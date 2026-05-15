@@ -1,0 +1,24 @@
+# SIDER raw data files (large, download separately from sideeffects.embl.de)
+*.tsv
+*.tsv.gz
+
+# Generated outputs (reproducible from notebook)
+outputs/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
